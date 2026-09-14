@@ -44,7 +44,7 @@ DEEPSEEK_BASE_URL = os.getenv("DEEPSEEK_BASE_URL")
 from langchain_openai import ChatOpenAI
 
 model = ChatOpenAI(
-    model="deepseek-v4-flash",
+    model="deepseek-flash",
     api_key=DEEPSEEK_API_KEY,
     base_url="https://api.deepseek.com",
     # 通过 model_kwargs 传递工具定义
